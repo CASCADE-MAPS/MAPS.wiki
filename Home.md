@@ -1,10 +1,11 @@
 # Multi-fidelity Airspace and Platform Simulation
-MAPS is a collection of simulation Collaboration Tools and Protocols, and 3D Airspace Environments developed in Unity.
+MAPS is a collection of drone simulation tools, protocols and 3D environment models.
 
-MAPS is developed with the intent to enable simulation of large numbers (>103) of drones, and other airspace users, with high spatial fidelity to gain a deep understanding of efficient flow patterns, risk, and robustness. The environment includes agent-based control to enable experiments with both centralised and de-centralised platforms, with each platform having authentic performance simulation such as payload/range, and manoeuvring limits.
-<p align="center">
-<img src="https://github.com/CASCADE-MAPS/MAPS/blob/main/docs/vid_thumbnail.png" width="384" height="216">
-<\p>
+MAPS draws on tools developed at University of Southampton, University of Bristol, Cranfield University, Imperial College London and The University of Manchester. This repository acts as a hub to provide access to, and documentation for, these tools. MAPS as a project intends to facilitate the combination of the tools in this repository to enable high fidelity simulation of large numbers (>103) of drones to gain a deep understanding of efficient flow patterns, risk, and robustness. Some tools in the repository may also be used for virtual training and mission rehearsal.
+
+MAPS draws on multiple development platforms, including: Unity, Python, Unreal Engine and MatLab.
+
+The use of Unity allows for Virtual Reality demonstration of simulations which aids in the study of social impacts such as visual obstruction and noise pollution.
 
 ## Get Started
 Tutorial resources in text and video formats.
@@ -13,14 +14,31 @@ Tutorial resources in text and video formats.
 
 [Text Tutorials](url_here)
 
+[Unity Crash Course](url_here)
+
+## Flight Log Visualisation
+Tools for reading flight log .bin files into Unity. Visualisation of flight trajectories and other data recorded by the autopilot. Capability to display multiple flight logs at once in the same scene.
+
+## Modular Aerodynamic Modelling and Simulation (Aeroblocks 2.0)
+Aeroblocks provides a modular aerodynamic "block" which may be used to construct bluff bodies and lifting bodies. This includes approximate simulation of drones, packages, foliage and debris, wings etc.
+
+## Agent-Based Drone Simulation
+Simulation of drone delivery networks using agent-based drones. Drones are given delivery tasks based on demand models which may use data from existing infrastructure such as medical supply.
+
 ## 3D Airspace Environments
-Template Unity projects to get started with.
+Template Unity projects and high quality models.
 
 [Forrest Environment](url_here)
 
 [Urban Environment](url_here)
 
 [Island Environment](url_here)
+
+[Model of Manchester (access limited to University parties)](url_here)
+
+[Model of Clifton Suspension Bridge (access limited to University parties)](url_here)
+
+[Model of Southampton (access limited to University parties)](url_here)
 
 ## Collaboration Tools and Protocols
 Scripts and tools which facilitate the sharing and communication of data between the MAPS environment and other simulations and models.
