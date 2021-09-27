@@ -3,7 +3,7 @@ MAPS is a collection of drone simulation tools, protocols and 3D environment mod
 
 MAPS draws on tools developed at University of Southampton, University of Bristol, Cranfield University, Imperial College London and The University of Manchester. This repository acts as a hub to provide access to, and documentation for, these tools. MAPS as a project intends to facilitate the combination of the tools in this repository to enable high fidelity simulation of large numbers (>103) of drones to gain a deep understanding of efficient flow patterns, risk, and robustness. Some tools in the repository may also be used for virtual training and mission rehearsal.
 
-MAPS draws on multiple development platforms, including: Unity, Python, Unreal Engine and MatLab.
+The tools in MAPS are developed using various platforms, including: Unity, Python, Unreal Engine and MatLab.
 
 The use of Unity allows for Virtual Reality demonstration of simulations which aids in the study of social impacts such as visual obstruction and noise pollution.
 
